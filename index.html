@@ -3,142 +3,162 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="theme-color" content="#101820">
-<title>STRIKE X — Tactical Operations</title>
+<meta name="theme-color" content="#101711">
+<title>STRIKE X — Stage 1</title>
 <style>
-:root{--bg:#0b1116;--panel:#121c23;--panel2:#18252d;--line:#2b3b43;--text:#edf3f1;--muted:#9aabae;--lime:#c4e36b;--orange:#e69b52;--red:#d9685e}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#24343a 0,#0b1116 55%);color:var(--text);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial;min-height:100vh}button,input{font:inherit}button{cursor:pointer;color:inherit;border:1px solid var(--line);background:#1b2a31;border-radius:8px;padding:10px 14px}button:hover{border-color:var(--lime)}button.primary{background:var(--lime);color:#172019;border:0;font-weight:800}button.ghost{background:transparent}button.danger{border-color:#743e3b;color:#ffaaa0}.hidden{display:none!important}.muted{color:var(--muted)}.tiny{font-size:11px}.eyebrow{letter-spacing:2px;color:var(--lime);font-size:10px;font-weight:800}.wrap{max-width:1180px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0 16px;gap:12px}.brand{display:flex;align-items:center;gap:11px}.brandmark{width:42px;height:42px;border:2px solid var(--lime);display:grid;place-items:center;transform:skew(-8deg);font-weight:1000;color:var(--lime);font-size:20px}.brandname{font-size:20px;font-weight:950;letter-spacing:3px}.brandname span{color:var(--lime)}.topright{display:flex;gap:8px;align-items:center}.pill{padding:6px 10px;border:1px solid var(--line);border-radius:30px;color:var(--muted);font-size:11px}.statusdot{display:inline-block;width:7px;height:7px;background:#9ad36b;border-radius:50%;margin-right:6px}.layout{display:grid;grid-template-columns:220px 1fr;gap:18px;margin-top:18px}.sidebar,.panel,.card{background:linear-gradient(145deg,#17232a,#10191f);border:1px solid var(--line);border-radius:13px}.sidebar{padding:12px;height:max-content;position:sticky;top:10px}.navbtn{display:flex;width:100%;text-align:left;gap:12px;align-items:center;background:transparent;border:0;color:var(--muted);margin:3px 0;padding:12px}.navbtn.active{background:#26383d;color:var(--lime);border:1px solid #465b4d}.navicon{width:22px;text-align:center;font-size:16px}.sidefoot{border-top:1px solid var(--line);margin-top:14px;padding:14px 8px 4px}.content{min-width:0}.hero{min-height:250px;border-radius:14px;border:1px solid #3c4d4d;background:linear-gradient(90deg,rgba(9,16,20,.96),rgba(9,16,20,.52)),linear-gradient(135deg,#394b45,#18262c 55%,#3d3328);padding:25px;display:flex;align-items:end;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:260px;height:260px;right:7%;top:8px;border:1px solid #91a88b44;border-radius:50%;box-shadow:0 0 0 28px #91a88b0d,0 0 0 58px #91a88b0a}.hero h1{font-size:clamp(32px,6vw,58px);line-height:.95;letter-spacing:1px;margin:10px 0}.hero p{max-width:460px;color:#c0ccca}.heroContent{position:relative;z-index:1}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.section{margin-top:18px}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.sectionhead h2{font-size:16px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{padding:15px}.mode{min-height:125px;position:relative;overflow:hidden}.mode strong{font-size:16px;display:block;margin:9px 0 4px}.mode .num{position:absolute;right:12px;bottom:-17px;font-size:76px;color:#ffffff0b;font-weight:1000}.tag{font-size:10px;color:var(--lime);letter-spacing:1px}.profile{display:flex;align-items:center;gap:12px}.avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#8b9c83,#293d3b);display:grid;place-items:center;font-size:22px;border:2px solid #a8bd83}.bar{height:6px;background:#29363a;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:28%;background:var(--lime)}.page{display:none}.page.active{display:block}.pagehead{margin:4px 0 16px}.pagehead h1{font-size:27px;margin:3px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.listrow{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.slot{background:#0e171c;border:1px dashed #526268;border-radius:9px;padding:13px;min-height:70px}.weapon{border:1px solid var(--line);border-radius:10px;padding:12px;background:#111b20}.weapon.selected{border-color:var(--lime);box-shadow:inset 0 0 0 1px var(--lime)}.weapon b{display:block}.weapon small{color:var(--muted)}.form{max-width:420px;margin:8vh auto;padding:24px}.form input{width:100%;padding:13px;margin:7px 0 12px;border:1px solid var(--line);background:#0d161b;color:white;border-radius:8px}.form label{color:var(--muted);font-size:12px}.form h1{letter-spacing:3px}.form .brand{margin-bottom:20px}.notice{border-left:3px solid var(--orange);padding:10px 12px;background:#382b1e55;color:#e8c69f;border-radius:5px;font-size:12px}.gamebox{background:#081015;border:1px solid var(--line);border-radius:12px;overflow:hidden}.gamebar{padding:10px 13px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#111c22}.gamecanvas{display:block;width:100%;height:min(62vh,520px);touch-action:none;background:#18251e}.gamecontrols{padding:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.gamecontrols button{min-width:65px}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px;background:#0e171c;border-radius:8px}.stat b{font-size:20px;display:block}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#d4e58b;color:#152019;padding:10px 16px;border-radius:20px;font-weight:800;z-index:10;box-shadow:0 8px 30px #0008}.footer{color:#718187;text-align:center;padding:22px;font-size:11px}
-@media(max-width:760px){.wrap{padding:12px}.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;padding:6px;gap:4px}.navbtn{width:auto;white-space:nowrap;padding:10px}.navbtn span:last-child{font-size:11px}.sidefoot{display:none}.grid{grid-template-columns:1fr 1fr}.hero{min-height:230px;padding:18px}.topright .pill{display:none}.two{grid-template-columns:1fr}.brandname{font-size:17px}}@media(max-width:420px){.grid{grid-template-columns:1fr}.hero h1{font-size:37px}.topright button{padding:8px}}
+:root{--lime:#b8d66b;--panel:rgba(12,18,14,.88);--line:rgba(190,215,145,.25);--white:#eef3e8}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101711;color:var(--white);font-family:Arial,Helvetica,sans-serif;touch-action:none}
+#game{position:fixed;inset:0;width:100%;height:100%;display:block;background:#28372b}
+.hud{position:fixed;inset:0;pointer-events:none}
+.topbar{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.brand,.stats,.help{background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(8px);border-radius:10px;padding:9px 12px}
+.brand strong{letter-spacing:3px;font-size:17px}.brand small{display:block;color:#b8c4ad;font-size:9px;letter-spacing:2px;margin-top:3px}
+.stats{display:flex;gap:15px;font-size:12px;flex-wrap:wrap}.stats b{color:var(--lime);font-size:14px}
+.health-wrap{position:absolute;left:12px;bottom:16px;width:min(230px,48vw);background:var(--panel);border:1px solid var(--line);padding:9px 11px;border-radius:9px}
+.health-label{display:flex;justify-content:space-between;font-size:11px;margin-bottom:6px;color:#dbe5d2}
+.health-track{height:8px;background:#3a4036;border-radius:10px;overflow:hidden}.health-fill{height:100%;width:100%;background:#a7c96a;transition:width .15s}
+.help{position:absolute;right:12px;bottom:14px;font-size:11px;line-height:1.55;color:#d5dfcc;max-width:210px}
+#startScreen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(135deg,rgba(6,12,8,.92),rgba(18,29,20,.72)),radial-gradient(ellipse at 70% 30%,#526344,#111a13)}
+.start-card{width:min(440px,100%);padding:28px;background:rgba(10,17,12,.88);border:1px solid rgba(190,215,145,.3);border-radius:16px;box-shadow:0 20px 70px #0009;text-align:center}
+.logo{font-size:clamp(35px,9vw,58px);font-weight:900;letter-spacing:7px;color:#eef4e6;text-shadow:0 3px 22px #a4c36a55}
+.logo span{color:var(--lime)}.sub{font-size:10px;letter-spacing:4px;color:#aab69f;margin:8px 0 24px}
+.start-card p{font-size:13px;line-height:1.6;color:#c6d0be}
+button{border:0;border-radius:8px;background:var(--lime);color:#172012;font-weight:800;letter-spacing:1px;padding:13px 22px;font-size:13px;cursor:pointer}
+button:active{transform:scale(.97)}
+#startBtn{width:100%;margin-top:14px}
+#mobileControls{display:none;position:fixed;inset:0;pointer-events:none}
+#stickBase{position:absolute;left:22px;bottom:28px;width:124px;height:124px;border-radius:50%;background:#10181088;border:2px solid #d2e0bd66;pointer-events:auto}
+#stick{position:absolute;left:37px;top:37px;width:46px;height:46px;border-radius:50%;background:#c1d78cbb;border:2px solid #eff6e2}
+#fireBtn{position:absolute;right:25px;bottom:38px;width:82px;height:82px;border-radius:50%;background:#b8d66bdd;border:3px solid #edf5d9;pointer-events:auto}
+#reloadBtn{position:absolute;right:33px;bottom:135px;width:58px;height:38px;padding:0;font-size:10px;pointer-events:auto;background:#d4d8c5}
+#toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);padding:8px 13px;border-radius:7px;background:#101810dd;border:1px solid var(--line);font-size:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+@media (pointer:coarse),(max-width:700px){#mobileControls{display:block}.help{display:none}.stats{gap:9px;font-size:10px}.stats b{font-size:12px}}
 </style>
 </head>
 <body>
-<div id="auth" class="wrap">
-  <div class="form panel">
-    <div class="brand"><div class="brandmark">X</div><div><div class="brandname">STRIKE <span>X</span></div><div class="eyebrow">TACTICAL OPERATIONS</div></div></div>
-    <div class="eyebrow">PLAYER ACCESS</div><h1 id="authTitle">WELCOME BACK</h1>
-    <p class="muted">Enter the operation. Your profile is saved on this device.</p>
-    <form id="authForm"><label>USERNAME</label><input id="username" maxlength="18" placeholder="Choose a callsign" required><label>ACCESS PIN (local demo)</label><input id="pin" type="password" minlength="4" maxlength="12" placeholder="At least 4 characters" required><button class="primary" style="width:100%;margin-top:8px" type="submit" id="authSubmit">ENTER LOBBY</button></form>
-    <p class="tiny muted">Offline prototype: this login is stored locally on this device. It is not an online account or secure authentication service.</p>
+<canvas id="game"></canvas>
+<div class="hud">
+  <div class="topbar">
+    <div class="brand"><strong>STRIKE <span style="color:#b8d66b">X</span></strong><small>TRAINING GROUND · STAGE 01</small></div>
+    <div class="stats"><div>AMMO<br><b id="ammo">30 / 120</b></div><div>TARGETS<br><b id="targets">0</b></div><div>MODE<br><b>TRAINING</b></div></div>
+  </div>
+  <div class="health-wrap"><div class="health-label"><span>PLAYER CONDITION</span><b id="healthText">100%</b></div><div class="health-track"><div class="health-fill" id="healthFill"></div></div></div>
+  <div class="help">PC: WASD / Arrow keys to move · Mouse to aim · Left click to fire · R to reload</div>
+</div>
+<div id="mobileControls">
+  <div id="stickBase"><div id="stick"></div></div>
+  <button id="reloadBtn">RELOAD</button>
+  <button id="fireBtn">FIRE</button>
+</div>
+<div id="toast"></div>
+<div id="startScreen">
+  <div class="start-card">
+    <div class="logo">STRIKE <span>X</span></div>
+    <div class="sub">TACTICAL COMBAT SIMULATION</div>
+    <p>STAGE 01 — BASIC PLAYABLE FOUNDATION<br>Enter the training ground. Move, aim and engage practice targets.</p>
+    <button id="startBtn">ENTER TRAINING GROUND</button>
+    <p style="font-size:10px;color:#8f9c87;margin-bottom:0">Prototype build · Single-player · Browser</p>
   </div>
 </div>
-<div id="app" class="wrap hidden">
-<header class="top">
- <div class="brand"><div class="brandmark">X</div><div><div class="brandname">STRIKE <span>X</span></div><div class="eyebrow">TACTICAL OPERATIONS</div></div></div>
- <div class="topright"><span class="pill"><i class="statusdot"></i>LOCAL PROFILE</span><button class="ghost" id="notifyBtn" title="Notifications">♢ <span class="tiny">ALERTS</span></button><button class="ghost" id="logoutBtn">EXIT ↗</button></div>
-</header>
-<div class="layout">
- <aside class="sidebar">
-  <button class="navbtn active" data-page="home"><span class="navicon">⌂</span><span>Lobby</span></button>
-  <button class="navbtn" data-page="profile"><span class="navicon">◉</span><span>Profile</span></button>
-  <button class="navbtn" data-page="armory"><span class="navicon">⌁</span><span>Armory</span></button>
-  <button class="navbtn" data-page="inventory"><span class="navicon">▣</span><span>Inventory</span></button>
-  <button class="navbtn" data-page="missions"><span class="navicon">⚑</span><span>Missions</span></button>
-  <button class="navbtn" data-page="training"><span class="navicon">◎</span><span>Training Ground</span></button>
-  <button class="navbtn" data-page="settings"><span class="navicon">⚙</span><span>Settings</span></button>
-  <div class="sidefoot"><div class="eyebrow">BUILD</div><b>FOUNDATION 0.1</b><p class="tiny muted">Offline playable prototype</p></div>
- </aside>
- <main class="content">
-  <section class="page active" id="page-home">
-   <div class="hero"><div class="heroContent"><div class="eyebrow">OPERATION // IRON FRONT</div><h1>OWN THE<br>BATTLEFIELD.</h1><p>Enter the training zone, prepare your loadout and build your tactical skills. STRIKE X operations begin here.</p><div class="row"><button class="primary" data-goto="training">▶ PLAY TRAINING</button><button data-goto="armory">OPEN ARMORY</button></div></div></div>
-   <div class="section row between"><div class="profile"><div class="avatar">✦</div><div><b id="welcomeName">OPERATOR</b><div class="tiny muted" id="welcomeUid">UID: SX-000000</div><div class="bar" style="width:150px;margin-top:7px"><i></i></div></div></div><span class="pill">LEVEL 01 · RECRUIT</span></div>
-   <div class="section sectionhead"><h2>SELECT OPERATION</h2><span class="tiny muted">AVAILABLE MODES</span></div>
-   <div class="grid">
-    <div class="card mode"><span class="tag">01 / SOLO</span><strong>SOLO OPERATIONS</strong><span class="muted tiny">Single-player training encounter.</span><div class="num">01</div><button class="primary" style="margin-top:13px" data-goto="training">DEPLOY</button></div>
-    <div class="card mode"><span class="tag">02 / DUO</span><strong>DUO OPERATIONS</strong><span class="muted tiny">Team mode planned for online services.</span><div class="num">02</div><button style="margin-top:13px" data-coming="Duo online requires a multiplayer server and matchmaking.">COMING SOON</button></div>
-    <div class="card mode"><span class="tag">03 / BR</span><strong>BATTLE ROYALE</strong><span class="muted tiny">Aircraft drop, large map and safe zone.</span><div class="num">03</div><button style="margin-top:13px" data-coming="Full battle royale is planned for a later development phase.">IN DEVELOPMENT</button></div>
-   </div>
-   <div class="section two"><div class="card"><div class="eyebrow">FIELD STATUS</div><h3>TRAINING SECTOR</h3><p class="muted tiny">A compact test range is available to test movement, aiming and shooting.</p><button data-goto="training">ENTER SECTOR →</button></div><div class="card"><div class="eyebrow">LATEST INTEL</div><h3>OPERATIONS BRIEF</h3><p class="muted tiny">This build is a foundation prototype. Online matchmaking, real battle royale and advanced 3D assets are not implemented yet.</p></div></div>
-  </section>
-  <section class="page" id="page-profile">
-   <div class="pagehead"><div class="eyebrow">OPERATOR RECORD</div><h1>PLAYER PROFILE</h1><p class="muted">Your local operator identity and training statistics.</p></div>
-   <div class="card"><div class="profile"><div class="avatar" style="width:76px;height:76px;font-size:30px">✦</div><div><h2 id="profileName">OPERATOR</h2><div class="muted tiny" id="profileUid">UID: —</div><span class="pill">RECRUIT · LEVEL 01</span></div></div><div class="section statgrid"><div class="stat"><b id="statKills">0</b><span class="tiny muted">TRAINING HITS</span></div><div class="stat"><b id="statShots">0</b><span class="tiny muted">SHOTS FIRED</span></div><div class="stat"><b id="statRuns">0</b><span class="tiny muted">DEPLOYMENTS</span></div></div></div>
-   <div class="section card"><h3>ACCOUNT DATA</h3><div class="listrow"><span class="muted">Profile type</span><b>Local prototype</b></div><div class="listrow"><span class="muted">Permanent local UID</span><b id="profileUid2">—</b></div><div class="listrow"><span class="muted">Cloud synchronization</span><b class="muted">Not connected</b></div></div>
-  </section>
-  <section class="page" id="page-armory">
-   <div class="pagehead"><div class="eyebrow">WEAPON SYSTEMS</div><h1>ARMORY</h1><p class="muted">Choose your training weapon. Loadout selection is saved locally.</p></div>
-   <div class="grid" id="weaponGrid"></div>
-   <div class="section card"><h3>ATTACHMENT CONFIGURATION</h3><p class="muted tiny">Optics shown here are configuration placeholders for the prototype. Compatibility and 3D weapon attachment models will be added with the full weapon system.</p><div class="row"><span class="pill">RED DOT 1x</span><span class="pill">2x OPTIC</span><span class="pill">4x OPTIC</span><span class="pill">6x OPTIC</span><span class="pill">8x OPTIC</span></div></div>
-  </section>
-  <section class="page" id="page-inventory">
-   <div class="pagehead"><div class="eyebrow">FIELD EQUIPMENT</div><h1>INVENTORY</h1><p class="muted">Prototype equipment slots and supplies.</p></div>
-   <div class="two"><div class="card"><h3>WEAPON SLOTS</h3><div class="slot" id="slotWeapon">Primary weapon</div><div class="slot" style="margin-top:8px">Secondary weapon · Empty</div></div><div class="card"><h3>SUPPLIES</h3><div class="listrow"><span>Bandage</span><b id="bandageCount">3</b></div><div class="listrow"><span>Medical kit</span><b>1</b></div><div class="listrow"><span>Smoke grenade</span><b>1</b></div><div class="listrow"><span>Flashlight</span><b>Not collected</b></div><div class="listrow"><span>Binoculars</span><b>Not collected</b></div></div></div>
-   <div class="section notice">Loot, backpack capacity, equipment drops and persistent match inventory are planned for the next gameplay phases.</div>
-  </section>
-  <section class="page" id="page-missions">
-   <div class="pagehead"><div class="eyebrow">FIELD OBJECTIVES</div><h1>MISSIONS</h1><p class="muted">Training objectives for this prototype.</p></div>
-   <div class="card"><div class="listrow"><div><b>First Contact</b><div class="tiny muted">Enter the training ground.</div></div><span class="pill">AVAILABLE</span></div><div class="listrow"><div><b>Marksmanship</b><div class="tiny muted">Hit 5 training targets.</div></div><span class="pill" id="missionAim">0 / 5</span></div><div class="listrow"><div><b>Field Familiarization</b><div class="tiny muted">Complete one deployment.</div></div><span class="pill" id="missionRun">0 / 1</span></div></div>
-  </section>
-  <section class="page" id="page-training">
-   <div class="pagehead"><div class="eyebrow">LIVE TRAINING SIMULATION</div><h1>TRAINING GROUND</h1><p class="muted">Top-down prototype range. Move with WASD or touch controls, aim and fire at targets.</p></div>
-   <div class="gamebox"><div class="gamebar"><span><b>SECTOR: RANGE-01</b> <span class="tiny muted">· OFFLINE</span></span><span class="tiny">HP <b id="hp">100</b> · AMMO <b id="ammo">30 / ∞</b> · HITS <b id="hits">0</b></span></div><canvas id="game" class="gamecanvas" width="900" height="520"></canvas><div class="gamecontrols"><div class="row"><button id="reloadBtn">↻ RELOAD</button><button id="medBtn">✚ MEDKIT</button><button id="flashBtn">☼ FLASHLIGHT: OFF</button></div><div class="row"><button id="pauseBtn">Ⅱ PAUSE</button><button class="danger" id="resetBtn">RESET RANGE</button></div></div></div>
-   <div class="section two"><div class="card"><b>CONTROLS</b><p class="tiny muted">Desktop: WASD to move, mouse to aim, click to fire, R reload. Mobile: use the directional pad and FIRE buttons below.</p><div class="row"><button class="move" data-dir="up">▲</button><button class="move" data-dir="left">◀</button><button class="move" data-dir="down">▼</button><button class="move" data-dir="right">▶</button><button id="touchFire" class="primary">FIRE</button></div></div><div class="card"><b>FIELD NOTES</b><p class="tiny muted">This is a simple 2D training prototype inside one HTML file. It is not the final photorealistic 3D battle royale. Godot will be used for the full 3D game.</p></div></div>
-  </section>
-  <section class="page" id="page-settings">
-   <div class="pagehead"><div class="eyebrow">SYSTEM CONFIGURATION</div><h1>SETTINGS</h1><p class="muted">Local prototype preferences.</p></div>
-   <div class="card"><div class="listrow"><div><b>Sound effects</b><div class="tiny muted">Training sound feedback</div></div><input type="checkbox" id="soundToggle" checked></div><div class="listrow"><div><b>Graphics profile</b><div class="tiny muted">Interface prototype only; not a 3D graphics setting</div></div><select id="quality"><option>Performance</option><option selected>Balanced</option><option>High</option></select></div><div class="listrow"><div><b>Control sensitivity</b><div class="tiny muted">Aim sensitivity</div></div><input id="sensitivity" type="range" min="1" max="10" value="5"></div><button class="primary" id="saveSettings">SAVE SETTINGS</button></div>
-   <div class="section notice">Important: this single-file HTML prototype stores profile and preferences in browser localStorage. It does not provide secure accounts, cloud saves, online multiplayer or native Android APK export.</div>
-  </section>
- </main>
-</div>
-<div class="footer">STRIKE X · ORIGINAL PROJECT PROTOTYPE · BUILD 0.1</div>
-<div id="toast" class="toast hidden"></div>
 <script>
 (()=>{
+"use strict";
+const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
 const $=id=>document.getElementById(id);
-const storeKey='strikex_local_v1';
-let data={};try{data=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch(e){data={}}
-function save(){localStorage.setItem(storeKey,JSON.stringify(data))}
-function uid(){return 'SX-'+Math.random().toString(36).slice(2,8).toUpperCase()}
-function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').classList.add('hidden'),2200)}
-function showApp(){ $('auth').classList.add('hidden');$('app').classList.remove('hidden');refreshProfile(); }
-if(data.username){showApp()}
-$('authForm').addEventListener('submit',e=>{e.preventDefault();const name=$('username').value.trim();const pin=$('pin').value;if(name.length<2||pin.length<4){toast('Enter a callsign and a PIN of at least 4 characters.');return}if(!data.uid)data.uid=uid();data.username=name;data.pin=pin;data.kills=data.kills||0;data.shots=data.shots||0;data.runs=data.runs||0;data.weapon=data.weapon||'M4A1';save();showApp();toast('Operator profile loaded.');});
-function refreshProfile(){const n=data.username||'OPERATOR',u=data.uid||'SX-000000';['welcomeName','profileName'].forEach(x=>$(x).textContent=n.toUpperCase());['welcomeUid','profileUid','profileUid2'].forEach(x=>$(x).textContent='UID: '+u);$('statKills').textContent=data.kills||0;$('statShots').textContent=data.shots||0;$('statRuns').textContent=data.runs||0;$('slotWeapon').textContent='Primary · '+(data.weapon||'M4A1');$('missionAim').textContent=(data.kills||0)+' / 5';$('missionRun').textContent=(data.runs||0)>0?'1 / 1':'0 / 1'}
-function page(name){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$('page-'+name).classList.add('active');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===name));if(name==='training')startGame()}
-document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>page(b.dataset.page));
-document.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>page(b.dataset.goto));
-document.querySelectorAll('[data-coming]').forEach(b=>b.onclick=()=>toast(b.dataset.coming));
-$('logoutBtn').onclick=()=>{data.username='';save();$('app').classList.add('hidden');$('auth').classList.remove('hidden');$('username').value='';$('pin').value='';};
-$('notifyBtn').onclick=()=>toast('No new operational alerts.');
-const weapons=[['M4A1','ASSAULT RIFLE','Balanced handling'],['AK-47','ASSAULT RIFLE','High recoil profile'],['SCAR-L','ASSAULT RIFLE','Stable control'],['UMP45','SUBMACHINE GUN','Close-range role'],['MP5','SUBMACHINE GUN','Fast handling'],['AWM','SNIPER RIFLE','Long-range role'],['M24','SNIPER RIFLE','Precision role'],['M249','LIGHT MACHINE GUN','Sustained fire'],['M1887','SHOTGUN','Close-range role'],['DESERT EAGLE','PISTOL','Sidearm']];
-function renderWeapons(){$('weaponGrid').innerHTML=weapons.map(w=>`<button class="weapon ${data.weapon===w[0]?'selected':''}" data-weapon="${w[0]}"><span class="tag">${w[1]}</span><b>${w[0]}</b><small>${w[2]}</small><div class="tiny muted" style="margin-top:9px">${data.weapon===w[0]?'✓ EQUIPPED':'SELECT LOADOUT'}</div></button>`).join('');document.querySelectorAll('[data-weapon]').forEach(b=>b.onclick=()=>{data.weapon=b.dataset.weapon;save();renderWeapons();refreshProfile();toast(data.weapon+' selected.');});}
-renderWeapons();
-$('saveSettings').onclick=()=>{data.quality=$('quality').value;data.sensitivity=$('sensitivity').value;data.sound=$('soundToggle').checked;save();toast('Settings saved on this device.');};
-if(data.quality)$('quality').value=data.quality;if(data.sensitivity)$('sensitivity').value=data.sensitivity;if(data.sound!==undefined)$('soundToggle').checked=data.sound;
-$('bandageCount').textContent='3';
-// Canvas training prototype
-const canvas=$('game'),ctx=canvas.getContext('2d');let player={x:450,y:260,r:13,hp:100,ammo:30,angle:0},targets=[],keys={},mouse={x:450,y:260,down:false},running=false,paused=false,flash=false,shots=0,hits=0,last=0;
-function spawn(){targets=[];for(let i=0;i<7;i++)targets.push({x:100+Math.random()*700,y:70+Math.random()*380,r:13,alive:true,phase:Math.random()*6})}
-spawn();
-function startGame(){if(!running){running=true;data.runs=(data.runs||0)+1;save();refreshProfile();} }
-function resizeCanvas(){/* fixed internal resolution scales responsively */}
-function draw(){
- ctx.clearRect(0,0,900,520);
- ctx.fillStyle='#26372b';ctx.fillRect(0,0,900,520);
- ctx.strokeStyle='#52614a';ctx.lineWidth=1;for(let x=0;x<900;x+=42){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,520);ctx.stroke()}for(let y=0;y<520;y+=42){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(900,y);ctx.stroke()}
- ctx.fillStyle='#344238';ctx.fillRect(35,35,830,450);ctx.strokeStyle='#82906a';ctx.strokeRect(35,35,830,450);
- // cover blocks
- for(let i=0;i<8;i++){let x=100+(i%4)*205,y=i<4?105:365;ctx.fillStyle='#5b6250';ctx.fillRect(x,y,65,35);ctx.fillStyle='#899078';ctx.fillRect(x+5,y+5,55,5)}
- targets.forEach(t=>{if(!t.alive)return;ctx.fillStyle='#9c5142';ctx.beginPath();ctx.arc(t.x,t.y,t.r,0,Math.PI*2);ctx.fill();ctx.fillStyle='#d8b99a';ctx.beginPath();ctx.arc(t.x,t.y-5,5,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#e3b47a';ctx.beginPath();ctx.moveTo(t.x-9,t.y+10);ctx.lineTo(t.x-15,t.y+24);ctx.moveTo(t.x+9,t.y+10);ctx.lineTo(t.x+15,t.y+24);ctx.stroke()});
- // player
- ctx.save();ctx.translate(player.x,player.y);ctx.rotate(player.angle);ctx.fillStyle='#c3d0a0';ctx.beginPath();ctx.arc(0,0,player.r,0,Math.PI*2);ctx.fill();ctx.fillStyle='#283b32';ctx.fillRect(0,-5,23,10);ctx.fillStyle='#e1d3a6';ctx.beginPath();ctx.arc(5,0,5,0,Math.PI*2);ctx.fill();if(flash){ctx.fillStyle='#ffe9a0';ctx.beginPath();ctx.moveTo(18,-5);ctx.lineTo(95,-25);ctx.lineTo(95,25);ctx.lineTo(18,5);ctx.fill()}ctx.restore();
- // HUD compass
- ctx.fillStyle='#e7eee0';ctx.font='12px system-ui';ctx.fillText('RANGE-01  /  '+(paused?'PAUSED':'ACTIVE'),18,22);ctx.fillText('N ↑',855,22);
- if(paused){ctx.fillStyle='#0009';ctx.fillRect(0,0,900,520);ctx.fillStyle='white';ctx.font='bold 32px system-ui';ctx.fillText('PAUSED',385,260)}
+let W=0,H=0,dpr=1,started=false,last=0,ammo=30,reserve=120,health=100,kills=0,fireHeld=false,lastShot=0,reloading=false;
+const keys={},mouse={x:0,y:0,down:false};
+const world={w:2200,h:1600};
+const player={x:1100,y:800,r:17,angle:0,speed:220};
+let camera={x:0,y:0};
+let bullets=[],targets=[],obstacles=[];
+const rand=(a,b)=>a+Math.random()*(b-a);
+function resize(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;canvas.width=Math.floor(W*dpr);canvas.height=Math.floor(H*dpr);canvas.style.width=W+'px';canvas.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0)}
+window.addEventListener('resize',resize);resize();
+function makeWorld(){
+  obstacles=[
+    {x:650,y:520,w:190,h:90},{x:1400,y:470,w:220,h:110},{x:780,y:1110,w:260,h:100},
+    {x:1510,y:1050,w:150,h:190},{x:300,y:900,w:170,h:100},{x:1770,y:760,w:190,h:100}
+  ];
+  targets=[];for(let i=0;i<12;i++)targets.push({x:rand(180,world.w-180),y:rand(160,world.h-160),r:14,alive:true,flash:0});
 }
-function loop(ts){if(!running)return;const dt=Math.min((ts-last)/16,2)||1;last=ts;if(!paused){let speed=2.8*dt;if(keys.w||keys.ArrowUp)player.y-=speed;if(keys.s||keys.ArrowDown)player.y+=speed;if(keys.a||keys.ArrowLeft)player.x-=speed;if(keys.d||keys.ArrowRight)player.x+=speed;player.x=Math.max(48,Math.min(852,player.x));player.y=Math.max(48,Math.min(472,player.y));player.angle=Math.atan2(mouse.y-player.y,mouse.x-player.x);if(mouse.down&&player.ammo>0)fire();}draw();requestAnimationFrame(loop)}
-function fire(){if(fire.cool)return;fire.cool=true;setTimeout(()=>fire.cool=false,180);player.ammo--;shots++;let alive=targets.filter(t=>t.alive);let nearest=null,dist=1e9;for(const t of alive){let d=Math.hypot(t.x-player.x,t.y-player.y),a=Math.atan2(t.y-player.y,t.x-player.x),diff=Math.atan2(Math.sin(a-player.angle),Math.cos(a-player.angle));if(Math.abs(diff)<.12&&d<dist){nearest=t;dist=d}}if(nearest&&dist<430){nearest.alive=false;hits++;data.kills=(data.kills||0)+1;save();refreshProfile();if(targets.every(t=>!t.alive))spawn()}data.shots=(data.shots||0)+1;save();$('ammo').textContent=player.ammo+' / ∞';$('hits').textContent=hits;}
-canvas.addEventListener('mousemove',e=>{let r=canvas.getBoundingClientRect();mouse.x=(e.clientX-r.left)/r.width*900;mouse.y=(e.clientY-r.top)/r.height*520});
-canvas.addEventListener('mousedown',()=>mouse.down=true);window.addEventListener('mouseup',()=>mouse.down=false);
-canvas.addEventListener('touchstart',e=>{e.preventDefault();const t=e.touches[0],r=canvas.getBoundingClientRect();mouse.x=(t.clientX-r.left)/r.width*900;mouse.y=(t.clientY-r.top)/r.height*520;mouse.down=true},{passive:false});canvas.addEventListener('touchend',()=>mouse.down=false);
-window.addEventListener('keydown',e=>{keys[e.key]=true;if(e.key.toLowerCase()==='r')reload()});window.addEventListener('keyup',e=>keys[e.key]=false);
-function reload(){player.ammo=30;$('ammo').textContent='30 / ∞';toast('Magazine reloaded.')}
-$('reloadBtn').onclick=reload;$('medBtn').onclick=()=>{player.hp=Math.min(100,player.hp+30);$('hp').textContent=player.hp;toast('Medical kit used.');};$('flashBtn').onclick=()=>{flash=!flash;$('flashBtn').textContent='☼ FLASHLIGHT: '+(flash?'ON':'OFF');toast(flash?'Flashlight on. Weapon use restricted in full game.':'Flashlight off.');};
-$('pauseBtn').onclick=()=>{paused=!paused;$('pauseBtn').textContent=paused?'▶ RESUME':'Ⅱ PAUSE';};
-$('resetBtn').onclick=()=>{player.x=450;player.y=260;player.hp=100;player.ammo=30;hits=0;spawn();$('hp').textContent=100;$('ammo').textContent='30 / ∞';$('hits').textContent=0;paused=false;toast('Training range reset.');};
-document.querySelectorAll('.move').forEach(b=>{const k={up:'w',down:'s',left:'a',right:'d'}[b.dataset.dir];b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>keys[k]=false));});
-$('touchFire').addEventListener('pointerdown',e=>{e.preventDefault();mouse.down=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>$('touchFire').addEventListener(ev,()=>mouse.down=false));
-draw();
+makeWorld();
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.opacity=1;clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.opacity=0,1300)}
+function updateHud(){$('ammo').textContent=ammo+' / '+reserve;$('targets').textContent=kills;$('healthText').textContent=health+'%';$('healthFill').style.width=health+'%'}
+function start(){started=true;$('startScreen').style.display='none';last=performance.now();requestAnimationFrame(loop)}
+$('startBtn').addEventListener('click',start);
+function worldPoint(sx,sy){return{x:sx+camera.x,y:sy+camera.y}}
+function blocked(x,y){return obstacles.some(o=>x>o.x-18&&x<o.x+o.w+18&&y>o.y-18&&y<o.y+o.h+18)}
+function movePlayer(dx,dy,dt){
+ let nx=clamp(player.x+dx*player.speed*dt,30,world.w-30),ny=clamp(player.y+dy*player.speed*dt,30,world.h-30);
+ if(!blocked(nx,player.y))player.x=nx;if(!blocked(player.x,ny))player.y=ny;
+}
+function shoot(){
+ const now=performance.now();if(now-lastShot<145||reloading)return;if(ammo<=0){toast('Magazine empty — reload');return}
+ lastShot=now;ammo--;const spread=rand(-.035,.035),a=player.angle+spread;
+ bullets.push({x:player.x+Math.cos(a)*25,y:player.y+Math.sin(a)*25,vx:Math.cos(a)*780,vy:Math.sin(a)*780,life:1.15});
+ for(const t of targets){if(!t.alive)continue;const dx=t.x-player.x,dy=t.y-player.y,dist=Math.hypot(dx,dy),ang=Math.atan2(dy,dx),diff=Math.atan2(Math.sin(ang-player.angle),Math.cos(ang-player.angle));if(dist<620&&Math.abs(diff)<.065){t.alive=false;kills++;break}}
+ updateHud();
+}
+function reload(){if(reloading||ammo===30||reserve<=0)return;reloading=true;toast('Reloading...');setTimeout(()=>{const n=Math.min(30-ammo,reserve);ammo+=n;reserve-=n;reloading=false;updateHud()},1050)}
+function update(dt){
+ let dx=0,dy=0;if(keys.w||keys.ArrowUp)dy--;if(keys.s||keys.ArrowDown)dy++;if(keys.a||keys.ArrowLeft)dx--;if(keys.d||keys.ArrowRight)dx++;
+ dx+=touchMove.x;dy+=touchMove.y;const len=Math.hypot(dx,dy);if(len>1){dx/=len;dy/=len}
+ if(len>.05)movePlayer(dx,dy,dt);
+ camera.x=clamp(player.x-W/2,0,world.w-W);camera.y=clamp(player.y-H/2,0,world.h-H);
+ const aim=mouse.active?worldPoint(mouse.x,mouse.y):{x:player.x+Math.cos(player.angle)*100,y:player.y+Math.sin(player.angle)*100};
+ player.angle=Math.atan2(aim.y-player.y,aim.x-player.x);
+ if(mouse.down||fireHeld)shoot();
+ bullets=bullets.filter(b=>{b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;return b.life>0&&b.x>0&&b.y>0&&b.x<world.w&&b.y<world.h});
+}
+function draw(){
+ ctx.clearRect(0,0,W,H);ctx.save();ctx.translate(-camera.x,-camera.y);
+ ctx.fillStyle='#344633';ctx.fillRect(0,0,world.w,world.h);
+ // terrain texture and grid-like ground detail
+ for(let i=0;i<260;i++){const x=(i*173)%world.w,y=(i*271)%world.h;ctx.fillStyle=i%2?'#40543b':'#2c3c2e';ctx.globalAlpha=.35;ctx.beginPath();ctx.ellipse(x,y,randStatic(12,42),randStatic(5,18),0,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;
+ // paths
+ ctx.strokeStyle='#77745d';ctx.lineWidth=115;ctx.beginPath();ctx.moveTo(100,800);ctx.lineTo(2100,800);ctx.moveTo(1100,80);ctx.lineTo(1100,1520);ctx.stroke();
+ ctx.strokeStyle='#a19b79';ctx.lineWidth=2;ctx.setLineDash([18,18]);ctx.beginPath();ctx.moveTo(100,800);ctx.lineTo(2100,800);ctx.moveTo(1100,80);ctx.lineTo(1100,1520);ctx.stroke();ctx.setLineDash([]);
+ // training markings
+ ctx.fillStyle='#b5bd8b';ctx.font='bold 18px Arial';ctx.fillText('STRIKE X  /  TRAINING SECTOR',850,180);
+ // obstacles
+ for(const o of obstacles){ctx.fillStyle='#202a22';ctx.fillRect(o.x+7,o.y+8,o.w,o.h);ctx.fillStyle='#626b58';ctx.fillRect(o.x,o.y,o.w,o.h);ctx.strokeStyle='#a1aa8a';ctx.lineWidth=3;ctx.strokeRect(o.x,o.y,o.w,o.h);ctx.fillStyle='#3c4939';ctx.fillRect(o.x+8,o.y+8,o.w-16,10)}
+ // targets
+ for(const t of targets){if(!t.alive)continue;ctx.save();ctx.translate(t.x,t.y);ctx.fillStyle='#151a15';ctx.beginPath();ctx.ellipse(0,8,13,17,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#b6a77c';ctx.beginPath();ctx.arc(0,-9,7,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#d2c69b';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-9,-1);ctx.lineTo(9,-1);ctx.stroke();ctx.restore()}
+ // bullets
+ ctx.fillStyle='#ffe6a0';for(const b of bullets){ctx.beginPath();ctx.arc(b.x,b.y,3,0,Math.PI*2);ctx.fill()}
+ // player shadow and soldier
+ ctx.save();ctx.translate(player.x,player.y);ctx.rotate(player.angle);
+ ctx.fillStyle='#101510';ctx.beginPath();ctx.ellipse(0,5,20,13,0,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#59664b';ctx.beginPath();ctx.ellipse(0,0,17,12,0,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#283326';ctx.fillRect(1,-5,24,10);
+ ctx.fillStyle='#a49a76';ctx.beginPath();ctx.arc(0,0,7,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#171d17';ctx.fillRect(12,-3,23,6);ctx.fillStyle='#b8d66b';ctx.fillRect(29,-2,5,4);
+ ctx.restore();
+ // world boundary
+ ctx.strokeStyle='#a8ba8b';ctx.lineWidth=8;ctx.strokeRect(0,0,world.w,world.h);
+ ctx.restore();
+ // crosshair
+ if(mouse.active){ctx.strokeStyle='#e4edcf';ctx.lineWidth=1;ctx.beginPath();ctx.arc(mouse.x,mouse.y,8,0,Math.PI*2);ctx.moveTo(mouse.x-13,mouse.y);ctx.lineTo(mouse.x-4,mouse.y);ctx.moveTo(mouse.x+4,mouse.y);ctx.lineTo(mouse.x+13,mouse.y);ctx.moveTo(mouse.x,mouse.y-13);ctx.lineTo(mouse.x,mouse.y-4);ctx.moveTo(mouse.x,mouse.y+4);ctx.lineTo(mouse.x,mouse.y+13);ctx.stroke()}
+}
+function randStatic(a,b){return a+((Math.sin(a*12.31+b*7.17)*43758.5)%1+1)%1*(b-a)}
+function loop(now){if(!started)return;const dt=Math.min((now-last)/1000,.04);last=now;update(dt);draw();requestAnimationFrame(loop)}
+window.addEventListener('keydown',e=>{keys[e.key]=true;if(e.key.toLowerCase()==='r')reload()});
+window.addEventListener('keyup',e=>keys[e.key]=false);
+canvas.addEventListener('mousemove',e=>{mouse.x=e.clientX;mouse.y=e.clientY;mouse.active=true});
+canvas.addEventListener('mousedown',e=>{if(e.button===0)mouse.down=true});
+window.addEventListener('mouseup',()=>mouse.down=false);
+canvas.addEventListener('touchstart',e=>{if(e.touches.length){const t=e.touches[0];mouse.x=t.clientX;mouse.y=t.clientY;mouse.active=true}},{passive:true});
+const touchMove={x:0,y:0},base=$('stickBase'),stick=$('stick');let stickId=null;
+base.addEventListener('pointerdown',e=>{stickId=e.pointerId;base.setPointerCapture(stickId);moveStick(e)});
+base.addEventListener('pointermove',e=>{if(e.pointerId===stickId)moveStick(e)});
+function moveStick(e){const r=base.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let x=e.clientX-cx,y=e.clientY-cy,l=Math.hypot(x,y),max=39;if(l>max){x=x/l*max;y=y/l*max}touchMove.x=x/max;touchMove.y=y/max;stick.style.transform=`translate(${x}px,${y}px)`}
+function endStick(e){if(e.pointerId===stickId){stickId=null;touchMove.x=touchMove.y=0;stick.style.transform='translate(0,0)'}}
+base.addEventListener('pointerup',endStick);base.addEventListener('pointercancel',endStick);
+$('fireBtn').addEventListener('pointerdown',e=>{e.preventDefault();fireHeld=true});['pointerup','pointercancel','pointerleave'].forEach(ev=>$('fireBtn').addEventListener(ev,()=>fireHeld=false));
+$('reloadBtn').addEventListener('click',reload);
+updateHud();
 })();
 </script>
 </body>
